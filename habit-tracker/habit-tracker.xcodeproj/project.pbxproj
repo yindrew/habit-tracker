@@ -29,22 +29,9 @@
 		49D01F0D2E6B797B004D07D9 /* habit-trackerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = "habit-trackerUITests.xctest"; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		49D01F152E6B797B004D07D9 /* Exceptions for "habit-tracker" folder in "habit-tracker" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 49D01EEE2E6B7979004D07D9 /* habit-tracker */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		49D01EF12E6B7979004D07D9 /* habit-tracker */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				49D01F152E6B797B004D07D9 /* Exceptions for "habit-tracker" folder in "habit-tracker" target */,
-			);
 			path = "habit-tracker";
 			sourceTree = "<group>";
 		};

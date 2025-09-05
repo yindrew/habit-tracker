@@ -8,4 +8,6 @@ IOS application for a gameified habit tracker
 make it easy to create a habit, and make the design clear.
 
 
+start with the initial home screen design. 
 
+should display out a list of routines that you can click into 
